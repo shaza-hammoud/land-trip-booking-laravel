@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Language artifacts
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.out
+*.class
+out/
+vendor/
+.env
